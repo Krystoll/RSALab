@@ -1,0 +1,28 @@
+# Компилированные файлы Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Папки сборки
+/bin/
+build/
+out/
+
+# Настройки IDE (IntelliJ IDEA)
+*.iml
+.idea/
+*.iws
+*.ipr
+.DS_Store
+
+# Логи
+*.log
+
+# Файлы с ключами (чтобы не заливать в Git)
+*.xml
+*.enc
+
+# OS-specific
+Thumbs.db
+.DS_Store
